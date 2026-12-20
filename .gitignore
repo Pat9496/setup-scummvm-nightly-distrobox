@@ -1,0 +1,23 @@
+# Editor / OS cruft
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.bak
+
+# Archives
+*.zip
+
+# Shell script byproducts
+*.log
+
+# AI coding agent configuration
+CLAUDE.md
+.claude/
+AGENTS.md
+.codex/
+.cursor/
+.cursorrules
+.windsurfrules
+.clinerules/
